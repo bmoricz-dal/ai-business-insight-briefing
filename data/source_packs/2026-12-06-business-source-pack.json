@@ -1,0 +1,746 @@
+{
+  "date": "2026-12-06",
+  "purpose": "AI business adoption, BI/workflow, FMCG/distribution, SME software and market intelligence source pack.",
+  "items": [
+    {
+      "source": "AWS Machine Learning Blog",
+      "type": "ai_data_tooling",
+      "title": "Meta ads is now available in AWS Quick",
+      "published": "Sun, 22 Nov 2026 01:59:13 +0000",
+      "url": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/",
+      "summary": "AWS Quick now has a Meta ads AI connector. Meta advertisers can use natural language in Quick to create, manage, and analyze campaigns while staying connected to the Meta ad management network, and combine Meta ad data with first- and third-party sources to build dashboards, documents, slide decks, and automated workflows.",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Microsoft Power BI Blog",
+      "type": "bi_tooling",
+      "title": "Workspace outbound access protection for Power BI semantic models and interactive reports (Generally Available)",
+      "published": "Tue, 24 Nov 2026 17:00:00 GMT",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Workspace-outbound-access-protection-for-Power-BI-semantic/ba-p/5435053",
+      "summary": "Workspace outbound access protection (OAP) is generally available for Power BI semantic models and interactive Power BI reports in Microsoft Fabric workspaces. With OAP, workspace admins can limit which data sources semantic models reach. They can also limit which semantic models in other workspaces interactive reports can query. These rules help reduce unintended outbound access and mitigate data exfiltration risks. Semantic model creators choose their data sources. Report authors choose their semantic models. Workspace admins decide which outbound connections they want to allow in their workspaces. You can have semantic models and reports in the same workspace if you don’t need strict governance controls. You can also place them in separate workspaces if you don’t want to give report authors direct access to the underlying data sources of the semantic models. Which workspace controls each connection An interactive report can always query a semantic model in its own local workspace. For a model in another workspace, however, the report workspace admin must add a Power BI Semantic Model exception to the report workspace’s OAP policy. The exception applies to the report workspace, n",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Microsoft Power BI Blog",
+      "type": "bi_tooling",
+      "title": "Power BI November 2026 Feature Summary",
+      "published": "Mon, 23 Nov 2026 20:38:13 GMT",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-November-2026-Feature-Summary/ba-p/5414287",
+      "summary": "If you haven’t already, read Arun Ulag’s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. ________________________________ Welcome to the November 2026 Power BI feature summary! We're sharing this month's updates ahead of the Power BI Desktop release, which will follow the week of November 23, 2026. This month’s updates make it easier to build, customize, manage, and share experiences across Power BI and Microsoft Fabric. Highlights include expanded ways to work with Microsoft Copilot, new reporting and visualization capabilities, enhancements to org apps, and updates that simplify data connectivity and semantic model deployment. Read on to explore the latest features and see how they can help you create more consistent, interactive, and accessible experiences with your data. Table of Contents Events and Announcements FabCon + SQLCon Atlanta is back, March 8–12, 2027 New in 2027: FabCon + SQLCon is going Down Under! Data Days: AI Work is live (Nov 2 – Dec 15) The Power BI DataViz World Championships are on! General Retiring standalone Power BI Copilot experiences in favor of Microsoft ",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Microsoft Power BI Blog",
+      "type": "bi_tooling",
+      "title": "Power BI at Ignite: Building on the momentum",
+      "published": "Tue, 17 Nov 2026 18:30:00 GMT",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-at-Ignite-Building-on-the-momentum/ba-p/5422974",
+      "summary": "If you haven't already, read Bogdan Crivat's Microsoft Fabric Ignite blog post for a complete look at our Ignite announcements across Microsoft Fabric. Coming out of FabCon/SQLCon in Barcelona and the Power Platform Community Conference, I'm more excited than ever about what's ahead for Power BI. It's been inspiring to see the community explore new AI-powered experiences and rethink how we interact with data, uncover insights, and make decisions. At FabCon, I shared that Power BI is entering its next chapter. Your ideas, enthusiasm, and feedback since then have helped shape what we're delivering this week. At Ignite, two key parts of that chapter are ready for you to try: Power BI Desktop for Apps and semantic views, both now in public preview. Power BI Desktop for Apps: Build apps where you already build reports In Barcelona, we gave you an early look at a new app-building experience in Power BI Desktop, powered by Fabric apps. This week, it arrives in preview as Power BI Desktop for Apps. It starts where Power BI always has with a semantic model you already trust. Choose a published semantic model, describe the app you want in natural language, and an agent builds it and iterates",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Supply Chain Dive",
+      "type": "fmcg_supply_chain_news",
+      "title": "Shippers aim to scale transport provider networks in 2027",
+      "published": "Fri, 04 Dec 2026 10:51:00 -0500",
+      "url": "https://www.supplychaindive.com/news/shippers-aim-to-scale-transport-provider-networks-in-2027/876180/",
+      "summary": "Shippers are betting on optionality to mitigate disruption amid an unpredictable market.",
+      "quality_note": "Industry source: useful sector context, but check whether evidence is narrow or anecdotal.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Supply Chain Dive",
+      "type": "fmcg_supply_chain_news",
+      "title": "How B2B payments are evolving",
+      "published": "Fri, 04 Dec 2026 10:24:00 -0500",
+      "url": "https://www.supplychaindive.com/news/how-b2b-payments-are-evolving/876420/",
+      "summary": "Technology catalysts, including ERP system integration, may finally help steer business-to-business payments to electronic rails, benefiting supplier-buyer transactions.",
+      "quality_note": "Industry source: useful sector context, but check whether evidence is narrow or anecdotal.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Supply Chain Dive",
+      "type": "fmcg_supply_chain_news",
+      "title": "UniUni could reduce US operations via potential Gofo deal, lawsuit claims",
+      "published": "Fri, 04 Dec 2026 09:58:49 -0500",
+      "url": "https://www.supplychaindive.com/news/uniuni-could-reduce-us-operations-via-potential-gofo-deal-lawsuit-claims/875988/",
+      "summary": "The delivery provider already scaled back its U.S. volume in preparation, per investor Oakmount Holdings, but UniUni denies the allegations.",
+      "quality_note": "Industry source: useful sector context, but check whether evidence is narrow or anecdotal.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Supply Chain Dive",
+      "type": "fmcg_supply_chain_news",
+      "title": "Shein faces $100M FTC settlement over supply chain, cotton-origin claims",
+      "published": "Thu, 03 Dec 2026 16:02:00 -0500",
+      "url": "https://www.supplychaindive.com/news/shein-faces-100m-ftc-settlement-over-supply-chain-cotton-origin-claims/876225/",
+      "summary": "The agency alleged the e-commerce company deceptively marketed certain products as meeting responsible sourcing thresholds, among other violations.",
+      "quality_note": "Industry source: useful sector context, but check whether evidence is narrow or anecdotal.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Supply Chain Dive",
+      "type": "fmcg_supply_chain_news",
+      "title": "Paper, plastic groups respond to new tariff proposal",
+      "published": "Thu, 03 Dec 2026 09:53:38 -0500",
+      "url": "https://www.supplychaindive.com/news/paper-plastic-groups-respond-to-new-tariff-proposal/876135/",
+      "summary": "While applauding the administration&rsquo;s approach, the Plastics Industry Association and American Forest & Paper Association call for cautious trade measures.",
+      "quality_note": "Industry source: useful sector context, but check whether evidence is narrow or anecdotal.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Logistics Manager",
+      "type": "logistics_distribution_news",
+      "title": "Air freight industry warns of disruption from new US import rules",
+      "published": "Thu, 03 Dec 2026 16:24:09 +0000",
+      "url": "https://www.logisticsmanager.com/air-freight-industry-warns-of-disruption-from-new-us-import-rules/",
+      "summary": "The post Air freight industry warns of disruption from new US import rules appeared first on Logistics Manager .",
+      "quality_note": "Industry source: useful sector context, but check whether evidence is narrow or anecdotal.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Logistics Manager",
+      "type": "logistics_distribution_news",
+      "title": "US proposes fresh tariffs: how will the latest round affect global supply chains?",
+      "published": "Thu, 03 Dec 2026 15:38:35 +0000",
+      "url": "https://www.logisticsmanager.com/us-proposes-fresh-tariffs-how-will-the-latest-round-affect-global-supply-chains/",
+      "summary": "The post US proposes fresh tariffs: how will the latest round affect global supply chains? appeared first on Logistics Manager .",
+      "quality_note": "Industry source: useful sector context, but check whether evidence is narrow or anecdotal.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Logistics Manager",
+      "type": "logistics_distribution_news",
+      "title": "US autonomous robot passes 50 million boxes unloaded",
+      "published": "Thu, 03 Dec 2026 15:08:43 +0000",
+      "url": "https://www.logisticsmanager.com/us-autonomous-robot-passes-50-million-boxes-unloaded/",
+      "summary": "The post US autonomous robot passes 50 million boxes unloaded appeared first on Logistics Manager .",
+      "quality_note": "Industry source: useful sector context, but check whether evidence is narrow or anecdotal.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Logistics Manager",
+      "type": "logistics_distribution_news",
+      "title": "New AMR software scales inventory management",
+      "published": "Thu, 03 Dec 2026 15:07:44 +0000",
+      "url": "https://www.logisticsmanager.com/amr-software-upgrade-scales-inventory-management/",
+      "summary": "The post New AMR software scales inventory management appeared first on Logistics Manager .",
+      "quality_note": "Industry source: useful sector context, but check whether evidence is narrow or anecdotal.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Logistics Manager",
+      "type": "logistics_distribution_news",
+      "title": "Independent watchdog urges further improvements to UK HGV driver facilities",
+      "published": "Thu, 03 Dec 2026 11:53:43 +0000",
+      "url": "https://www.logisticsmanager.com/independent-watchdog-urges-further-improvements-to-uk-hgv-driver-facilities/",
+      "summary": "The post Independent watchdog urges further improvements to UK HGV driver facilities appeared first on Logistics Manager .",
+      "quality_note": "Industry source: useful sector context, but check whether evidence is narrow or anecdotal.",
+      "relevance_score": 5
+    },
+    {
+      "source": "The Guardian Business",
+      "type": "independent_news",
+      "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+      "published": "Sun, 06 Dec 2026 08:00:50 GMT",
+      "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+      "summary": "Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models Artists and makers are closing their shops on Etsy even though it means missing out on vital Christmas sales after the online marketplace said their content could be used to train AI models. The small businesses are taking the dramatic step over fears their work could become more vulnerable to copycats because of changes to the site’s terms and conditions that include a new AI policy. Continue reading...",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Google News - UK SME AI adoption",
+      "type": "news_search",
+      "title": "Up to 95% discounts offered through partnership to help small businesses save time and money by adopting AI - GOV.UK",
+      "published": "Tue, 01 Dec 2026 09:53:11 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeTRmUlMxbGUtV3JlNW1rQmd1b19YT0gxbUg1cDMwZXhVMnhIUVNaQ2VMdVFmOFNsUDc3RzRQeS0tTEZ5ZEI2UWtqc3F3WkFRbGFLTTJMcWExWTBjTjVPSGdWVUtjc0I5cUNvM3J2TDJBYmtlNE1abDNzdlhuVmtTMnVkbnZoYmZNWWpZRTNJdFBUSFE0VmM5X2dYY1pFMEJqTFljajF5a0tWSFhpS0FBcHpyenZabmRKdk5nQXJZbWVHX1J6ZVZoRzlUTC00T2RTa1l3VjBibEE?oc=5",
+      "summary": "Up to 95% discounts offered through partnership to help small businesses save time and money by adopting AI GOV.UK",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Google News - UK SME AI adoption",
+      "type": "news_search",
+      "title": "UK small businesses overtake US in AI adoption for first time - ByteStart",
+      "published": "Fri, 27 Nov 2026 10:54:34 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zeVoxRDBXcTRaMW0xQ0RuRGNiM2pjcUxtZDFfTE1zZVJPYmpxZTBwUTFHVzlySHdsWXNtOTd3OHQ0d1puUHFMcEZpdFpUZFQ5Umh6S2o2eG9CdjQ0UVE3YmlWLWZSclZRSFEzWHRWY01WMzZBYmF1Y3pMTVk?oc=5",
+      "summary": "UK small businesses overtake US in AI adoption for first time ByteStart",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Google News - UK SME AI adoption",
+      "type": "news_search",
+      "title": "Bluehost AI Builder Tour Hits London to Help SMEs Master the 'Agentic Era' - FF News",
+      "published": "Tue, 01 Dec 2026 13:39:36 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT0ZZRUs4eVZMZFJtUDdadmI4dEdVc2c3a1AyVU51TkpmbW1OejE0ZG5oUzMzZk1JUkNGbG1uTkF0SXZOSE5heU5PVDlGRXViMEpSVWl2SFB4WkEzVTBoQkhpRUZkY2RWc0dxdGo1aE1VVEtXeTV1VzVkNVJlZ3BUY1FKMUNzQVFCVnoyNGIxV0g2cEpTNGdSYjVadXNFZG5DREozYkNn?oc=5",
+      "summary": "Bluehost AI Builder Tour Hits London to Help SMEs Master the 'Agentic Era' FF News",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Google News - UK SME AI adoption",
+      "type": "news_search",
+      "title": "Byte-sized growth: Supporting SMEs to get more from AI - Social Market Foundation",
+      "published": "Mon, 19 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0hqM3AwSGhod0t5WmRVOUxrRWRaNzZQZm9UeWdGTHhHMXpuZldrU0VYcFRjVjBfYXVUT2hpeHZfTjBCWGQ4Nkcyekc4RWtZaklfTEVFeWp5QW8wVTl1LWNDSTM3c3JQZWJBY2F0bDM5V2xibm40VWpYbE1BLWRzRXdPOUJBeE5fakpyOHl1bDNWWkE?oc=5",
+      "summary": "Byte-sized growth: Supporting SMEs to get more from AI Social Market Foundation",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Google News - UK SME AI adoption",
+      "type": "news_search",
+      "title": "Government teams up with 17 firms to boost tech and AI adoption among small businesses - Asian Trader",
+      "published": "Tue, 01 Dec 2026 11:56:16 GMT",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yTWZkWHZUem5QaUo0ajNFa1Z3bFFkb3hqS2xyZDN1Q2xSNlJGcjlvM2FGYVhTNk50RHpad0s1UzZ0MWlfYjlhbWVsdlZVbEJyVllKZmlmUEpDMzhLUTlYQmNTdmdIR3pjTHRv?oc=5",
+      "summary": "Government teams up with 17 firms to boost tech and AI adoption among small businesses Asian Trader",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Google News - FMCG AI supply chain UK",
+      "type": "news_search",
+      "title": "Microlise: How AI & Telematics Are Transforming UK Logistics - Supply Chain Digital",
+      "published": "Wed, 02 Dec 2026 16:23:48 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNWNnUjRqY0N3b3VQcHZpZHpHNHJGV1A4Nnl5NDc5SE5Db2hJeF9SUjViS3h5TEVFV1V0ZkpTdGZ1WXZlZ0p1OTFMclNTd0g0NDlhMGxwUDBaRkxCc3p2RjQ5QVdXS3dLMlNZc3p1RWVxbU9ET0tNVTAyVjBjTzE1cDB6Ulp4N0p0R3BKQVF5cDdRWG9Fc1R1YWV5VnpKSVJCVXZRNGpnanoxanM?oc=5",
+      "summary": "Microlise: How AI & Telematics Are Transforming UK Logistics Supply Chain Digital",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Google News - FMCG AI supply chain UK",
+      "type": "news_search",
+      "title": "Skills: the missing link in supply chain resilience - The Grocer",
+      "published": "Thu, 22 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY0hZOW9iY2FpX0tleVhSNlBXdWhQZExGSjM2cW1UQVdTUVNyMjBGWVFBZDJXM1h2WWxsd0hhdFc5bVFIU3JxNXpMMUJCc01YX2lvWUZzMFk2UWN2Y0lYcG9GRUU4bElvOVRZZS1yNGdQMVhmZXRQallVYjUxRl81QXR2dG9DTmZiMGJlQ1dHenpENURmUEZ5MQ?oc=5",
+      "summary": "Skills: the missing link in supply chain resilience The Grocer",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Google News - business intelligence AI workflow",
+      "type": "news_search",
+      "title": "Generative Artificial Intelligence Adoption in Business Process Automation Faces Trust and Efficiency Hurdles - Bioengineer.org",
+      "published": "Mon, 30 Nov 2026 18:54:23 GMT",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMjRaSUhKb0tuM2VpRnpfVVpENWhDMndCUTZySTY2YVFHOGpiY2s3SUpQekJHMncwcmh6X3JBTGRhM0ZJc09oY2VuNlR5blJ1Z0NyaUFKeU1PWmFPVXRYYkVJR3FQOTJJUzZkcXZwcDlJb2Z1NkFzTUNMeGdVMGhBQXJ4QTlyWHE1Y056MmJFWExteU5mRWJGRzRvcHlDZll4MFp3Y1Z0OHhCWFB0TW1pRnQ2cFN2M2NZQmdhMHluMWpxZm1NWkt3RnB3XzNQTWs?oc=5",
+      "summary": "Generative Artificial Intelligence Adoption in Business Process Automation Faces Trust and Efficiency Hurdles Bioengineer.org",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Google News - business intelligence AI workflow",
+      "type": "news_search",
+      "title": "Lenovo and ServiceNow Expand Partnership for AI-Driven IT Workflow Automation - HPCwire",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdkVheDMtcjNIcnJRMGQ4MWxRNFlwd01kbEw2V21tMHY0ZWRDXzNkaWExbGpxQzZERnFEQXg0Q1d3YXJXUm1TV016aW5xazFsbU84bWdJWkxKbnV3dFVaZUo1SDU5RWVYZzM4ZjBnbkwxZHF5VkxEZzlPMUNuZjhlbXduMnVtWk1mcDY5LWFKVWhaWFBnSVY4VThxbmJiQ3IyUmczYXp5VUlkX1hjWkFKeF95VlBJNnc5dE5iQlhSeUxOYzBnWkE?oc=5",
+      "summary": "Lenovo and ServiceNow Expand Partnership for AI-Driven IT Workflow Automation HPCwire",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Google News - business intelligence AI workflow",
+      "type": "news_search",
+      "title": "Top 22 AI automation tools for optimizing your workflows - Hostinger",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RaUU5c05fcVFwV1c0ZEUyLXlzQ0ZlbWZGZ1dRenZSVE93cjFnLTN1a0cwVk45a1I0eU0xUUxIbzJsOWtGVDZpWkMwUmYtZ25TR2t2RmltSUpwNFVzZEQzMWRrNkhBOXE2ZTdnblhvVUNrdw?oc=5",
+      "summary": "Top 22 AI automation tools for optimizing your workflows Hostinger",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Google News - business intelligence AI workflow",
+      "type": "news_search",
+      "title": "AI Automation Market Size, Share, Growth Forecast, 2034 - Fortune Business Insights",
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vdUdZcjJRc1VBTWZvOS1aazE3MzVvQjVwXzA0bmNnaTlSUWhZcXYwZW1USnVobmxWVUNETXZwT1hPLU5JM2UzVElWdXpnLXRsdklGZkNyaEVMeWpLZWVQNUNqdWFvOGF0cEpza1JBU25pWWYteEE?oc=5",
+      "summary": "AI Automation Market Size, Share, Growth Forecast, 2034 Fortune Business Insights",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Google News - business intelligence AI workflow",
+      "type": "news_search",
+      "title": "10 Best AI Tools for Financial Analysis [2027] - Hebbia",
+      "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14a1JEYVpRUXlCVnUzVFp2X1BkNXdtR29xR29lT1hiSGNwMXdHRVNKYThUa3A5NWRmUW03WEtmdkxUSzdkakpydGJFWGVEdS14YVJ3WXlQSmFPWXJkSk5WV1hwTDJaWDdQUHdhWTMxVmxDZw?oc=5",
+      "summary": "10 Best AI Tools for Financial Analysis [2027] Hebbia",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Google News - retail distribution AI UK",
+      "type": "news_search",
+      "title": "Globant's Retail 2026 Report: Shopping AI Agents Will Define Which Retailers Win This Holiday Season - PR Newswire UK",
+      "published": "Wed, 02 Dec 2026 19:43:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUlRsY0Y3MWFuMmJ3OEtEd0ZRUmFFTEJoV1BRallVbEo3YmJfNjRpSUE5akZGY0dFNWlCMjIySVV6N2otbjN2aEZkQjJ2bzdMY0kzSmRra0ZrSGRkTWRCRjJ0N3N2QS1meHJrRTVHQTJkMHdQSi0ySU1HZzhocV8zb0NDUmxlX2xCQUszQXR1ejc0Y2VLSjd3ZFF3UUd6aG1DczFWYU9Zd1Nia1hmZDZ1a3FIS3pUMzJ1Z3JqWE05X1ZjTU1ZaS1xVFA1U18xMndOZW9CNjRiNy12ZWx4MU9OUTZzTi1EYW8yUV9DUA?oc=5",
+      "summary": "Globant's Retail 2026 Report: Shopping AI Agents Will Define Which Retailers Win This Holiday Season PR Newswire UK",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Google News - retail distribution AI UK",
+      "type": "news_search",
+      "title": "Global Banking Annual Review 2026: Precision with speed - McKinsey & Company",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOGMxZW9DUi1QOXoyd2N1Y3lnTTRBX25tanFkTFlNblVPSTU2YUhMOVBhbVc1em43bXNfRDlBWlpyeDRpOGh1djFGUGM1YW00a0RIRGYydHJJRGtlZGtKbURyTjIzd1N4OEZidTBET1ctVHJQUWxTZXBuQkZ2czFtakVjUHZDT05UNmpCYXlTOWFmOEo4Z3AwakFnY2Y?oc=5",
+      "summary": "Global Banking Annual Review 2026: Precision with speed McKinsey & Company",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Google News - retail distribution AI UK",
+      "type": "news_search",
+      "title": "What slowed UK retail sales growth in September 2026? - Fibre2Fashion",
+      "published": "Thu, 15 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaGRVaUtabUtRSGZoeXRFYzZiaGZ0Y2xUNWN5am0yWDl3cmw2NkwzWEdaRVhMeVNQTFd0RE54LURuZkN2YjRmMnRaMEFuV29mREc5R0pTVW1taVBucTNGU0hMTEZxR3hHNXhxaDN0SGJjWXZuT0NQRktURDhKZW9VN2JWTlRvYkhNSFMzekFKOFhKaHF3MDVFdkwwdkRJNXhPRXpOTTNsUVctWU1pTzZpYmZxVS1DRjFUWFFGWnFQSjQ2Y1EtRkE?oc=5",
+      "summary": "What slowed UK retail sales growth in September 2026? Fibre2Fashion",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 5
+    },
+    {
+      "source": "ONS",
+      "type": "official_watchlist",
+      "title": "ONS business, economy and technology statistics",
+      "published": "2026-12-06",
+      "url": "https://www.ons.gov.uk/",
+      "summary": "Official UK statistics source for business conditions, productivity, retail, labour market and economic context.",
+      "manual_check": true,
+      "quality_note": "Official source: credible context, but may be broad or slow-moving.",
+      "relevance_score": 5
+    },
+    {
+      "source": "OECD",
+      "type": "official_watchlist",
+      "title": "OECD AI, SMEs, productivity and digital adoption",
+      "published": "2026-12-06",
+      "url": "https://www.oecd.org/",
+      "summary": "Useful for international context on SME digital adoption, productivity, AI diffusion and policy.",
+      "manual_check": true,
+      "quality_note": "Official source: credible context, but may be broad or slow-moving.",
+      "relevance_score": 5
+    },
+    {
+      "source": "The Grocer",
+      "type": "fmcg_watchlist",
+      "title": "The Grocer - UK FMCG and grocery sector",
+      "published": "2026-12-06",
+      "url": "https://www.thegrocer.co.uk/",
+      "summary": "Specialist UK FMCG and grocery source. Useful for suppliers, wholesalers, pricing, retail pressure and distribution signals.",
+      "manual_check": true,
+      "quality_note": "Industry source: useful sector context, but check whether evidence is narrow or anecdotal.",
+      "relevance_score": 5
+    },
+    {
+      "source": "IGD",
+      "type": "fmcg_watchlist",
+      "title": "IGD grocery, retail and supply-chain insight",
+      "published": "2026-12-06",
+      "url": "https://www.igd.com/",
+      "summary": "Useful for grocery, retail, wholesale and supply-chain context.",
+      "manual_check": true,
+      "quality_note": "Industry source: useful sector context, but check whether evidence is narrow or anecdotal.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Kantar",
+      "type": "fmcg_watchlist",
+      "title": "Kantar retail and FMCG insights",
+      "published": "2026-12-06",
+      "url": "https://www.kantar.com/uki/industries/retail",
+      "summary": "Professional insight source for FMCG, retail, consumers and brand performance.",
+      "manual_check": true,
+      "quality_note": "Industry source: useful sector context, but check whether evidence is narrow or anecdotal.",
+      "relevance_score": 5
+    },
+    {
+      "source": "NielsenIQ",
+      "type": "fmcg_watchlist",
+      "title": "NielsenIQ retail and FMCG insights",
+      "published": "2026-12-06",
+      "url": "https://nielseniq.com/global/en/insights/",
+      "summary": "Professional retail and FMCG data source for market trends, consumer behaviour and category performance.",
+      "manual_check": true,
+      "quality_note": "Industry source: useful sector context, but check whether evidence is narrow or anecdotal.",
+      "relevance_score": 5
+    },
+    {
+      "source": "Microsoft Power BI Blog",
+      "type": "bi_tooling",
+      "title": "Paginated reports in Power BI support outbound access protection (Preview)",
+      "published": "Tue, 24 Nov 2026 18:00:00 GMT",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Paginated-reports-in-Power-BI-support-outbound-access-protection/ba-p/5435045",
+      "summary": "Paginated reports can combine data from Power BI semantic models and other data sources with external resources such as maps and images. Workspace admins can control which destinations the Power BI service can reach when it renders these reports. Paginated reports now support workspace outbound access protection (OAP). When a workspace admin enables OAP for a Fabric workspace, outbound connections from paginated reports are blocked by default. The workspace admin can then create OAP exception rules to allow the connection types and destinations that the reports in that workspace are supposed to access. Why control outbound access at the workspace level? OAP helps workspace admins reduce unintended outbound access when the Power BI service renders paginated reports. Report authors define the data and content their reports need, and workspace admins decide which connections to allow. Authors can keep designing print-ready operational, financial, and regulatory reports using approved connections. How OAP applies to paginated report connections A paginated report might query a Fabric lakehouse or an Azure SQL database for transaction data, query a Power BI semantic model for business m",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 4
+    },
+    {
+      "source": "OpenAI News",
+      "type": "company_primary_ai",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "published": "Thu, 03 Dec 2026 14:00:00 GMT",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 3
+    },
+    {
+      "source": "AWS Machine Learning Blog",
+      "type": "ai_data_tooling",
+      "title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
+      "published": "Sat, 21 Nov 2026 01:06:42 +0000",
+      "url": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
+      "summary": "AWS Quick is the AI workspace built only for work. Today we're releasing updates that help your team get more done: build and run business-process flows in chat, triage your day in the updated web app, get more complete answers from multiple agents at once, and connect new data sources like Meta ads and Amplitude.",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 3
+    },
+    {
+      "source": "Microsoft Power BI Blog",
+      "type": "bi_tooling",
+      "title": "Announcing the retirement of R and Python visuals in Power BI",
+      "published": "Mon, 09 Nov 2026 19:00:39 GMT",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Announcing-the-retirement-of-R-and-Python-visuals-in-Power-BI/ba-p/5400748",
+      "summary": "The built-in R and Python visuals in Power BI will retire in May 2027 . What changes This retirement applies only to R and Python visuals in interactive Power BI reports. Python scripts used in Power Query to populate tables are not affected. Power BI service: At retirement, all R and Python visuals will stop working in published reports, including those published before retirement. R-powered custom visuals: Custom visuals that use R will also no longer work at retirement. Older versions of Power BI Desktop: These visuals will continue to work locally using R and Python installed on your machine. Future versions of Power BI Desktop: After retirement, R and Python visuals will be removed, so you won't be able to add them to reports. What you need to do No migration within your report will recreate your exact R or Python visual. You must replace it with a different visualization before retirement. Start reviewing your reports for R and Python visuals and communicate within your organization that reports using them will be impacted. Preserve their scripts and dependencies. If you use Power BI project (PBIP) format and Git-integrated workspaces , search your report definitions in sourc",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 3
+    },
+    {
+      "source": "MIT Sloan Management Review",
+      "type": "professional_insight",
+      "title": "Four Habits of Tech-Savvy Leaders",
+      "published": "Tue, 24 Nov 2026 12:00:48 +0000",
+      "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/",
+      "summary": "Sidsel Sorensen / Ikon Images The new technology thundered onto the scene, generating fear and elation. Financial markets gyrated. An army of workers trained up quickly, many occupying jobs that had never existed before. Infrastructure no one could have anticipated needing was built at a breakneck pace. All the while, people hotly debated the technology’s [&#8230;]",
+      "quality_note": "Professional insight source: useful framing, but may be marketing-led.",
+      "relevance_score": 3
+    },
+    {
+      "source": "The Guardian Business",
+      "type": "independent_news",
+      "title": "Fortnum & Mason boss vows to double down on ‘absolutely critical’ diversity initiatives",
+      "published": "Sun, 06 Dec 2026 06:00:48 GMT",
+      "url": "https://www.theguardian.com/business/2026/dec/06/fortnum-mason-boss-diversity-initiatives-equality-act-taskforce",
+      "summary": "Tom Athron says Fortnum’s is committed to efforts to protect Equality Act as taskforce launches to support inclusive policies The chief executive of Fortnum & Mason has said he was shocked when businesses responded to Donald Trump’s election by scrapping their diversity initiatives, as he vowed to double down on inclusive policies. Tom Athron has had the top job at the royals’ grocer since 2020, and has held senior roles at retailers including Matches Fashion and John Lewis. He lent one of the grand private event rooms at Fortnum’s store in Piccadilly for the launch of the new Equality Act taskforce earlier this week. Continue reading...",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 3
+    },
+    {
+      "source": "GOV.UK SMEs digital adoption",
+      "type": "official_policy",
+      "url": "https://www.gov.uk/api/search.json?q=SME%20digital%20adoption%20artificial%20intelligence&count=5&order=updated-newest",
+      "error": "HTTP Error 422: Unknown Error",
+      "quality_note": "Official source: credible context, but may be broad or slow-moving.",
+      "relevance_score": 3
+    },
+    {
+      "source": "GOV.UK business productivity technology",
+      "type": "official_policy",
+      "url": "https://www.gov.uk/api/search.json?q=business%20productivity%20technology%20SME&count=5&order=updated-newest",
+      "error": "HTTP Error 422: Unknown Error",
+      "quality_note": "Official source: credible context, but may be broad or slow-moving.",
+      "relevance_score": 3
+    },
+    {
+      "source": "OpenAI News",
+      "type": "company_primary_ai",
+      "title": "Expanding AI access for California’s public servants",
+      "published": "Fri, 04 Dec 2026 16:00:00 GMT",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 2
+    },
+    {
+      "source": "OpenAI News",
+      "type": "company_primary_ai",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "published": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 2
+    },
+    {
+      "source": "Google DeepMind Blog",
+      "type": "company_primary_ai",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "published": "Tue, 01 Dec 2026 16:58:29 +0000",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 2
+    },
+    {
+      "source": "AWS Machine Learning Blog",
+      "type": "ai_data_tooling",
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "published": "Fri, 04 Dec 2026 15:47:36 +0000",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "summary": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 2
+    },
+    {
+      "source": "AWS Machine Learning Blog",
+      "type": "ai_data_tooling",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "published": "Mon, 30 Nov 2026 18:55:54 +0000",
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+      "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 2
+    },
+    {
+      "source": "AWS Machine Learning Blog",
+      "type": "ai_data_tooling",
+      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
+      "published": "Tue, 24 Nov 2026 05:01:14 +0000",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
+      "summary": "Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs. The first two offerings, in public preview, are Anthropic's Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC), which give you control over your data when you use Claude Fable models.",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 2
+    },
+    {
+      "source": "MIT Sloan Management Review",
+      "type": "professional_insight",
+      "title": "The Trouble With Continuous Personal Growth",
+      "published": "Mon, 23 Nov 2026 12:00:07 +0000",
+      "url": "https://sloanreview.mit.edu/article/the-trouble-with-continuous-personal-growth/",
+      "summary": "Grundini/Ikon Images For four decades, I have studied work and working lives. During that time, I have watched assumptions that once seemed secure begin to unravel: that work happens in one location; that expertise accumulates steadily; that a career unfolds within one organization; that working life has a beginning, middle, and end. The pandemic, longer [&#8230;]",
+      "quality_note": "Professional insight source: useful framing, but may be marketing-led.",
+      "relevance_score": 2
+    },
+    {
+      "source": "MIT Sloan Management Review",
+      "type": "professional_insight",
+      "title": "Designing Customization Journeys to Build More Valuable Customer Relationships",
+      "published": "Tue, 17 Nov 2026 12:00:16 +0000",
+      "url": "https://sloanreview.mit.edu/article/designing-customization-journeys-to-build-more-valuable-customer-relationships/",
+      "summary": "Gillian Blease/Ikon Images When fast-casual restaurant chain Sweetgreen had its 2021 initial public offering, it highlighted its customizable salads (like the Super Green Goddess) and bowls (like the Chicken Pesto Parm). “Our single most popular item is the ‘custom’ salad or bowl, which can include millions of combinations from 40-plus ingredients,” the 140-location company stated [&#8230;]",
+      "quality_note": "Professional insight source: useful framing, but may be marketing-led.",
+      "relevance_score": 2
+    },
+    {
+      "source": "MIT Sloan Management Review",
+      "type": "professional_insight",
+      "title": "The Silent Eldercare Crisis: How Leaders Can Help",
+      "published": "Mon, 16 Nov 2026 12:46:23 +0000",
+      "url": "https://sloanreview.mit.edu/article/the-silent-eldercare-crisis-how-leaders-can-help/",
+      "summary": "Andrew Baker/Ikon Images As of 2024, over 38 million Americans were providing unpaid care to an older adult. Almost two-thirds of them, 62%, were doing so while working. That means that 16% of all active U.S. workers were helping out an aging parent or loved one while simultaneously holding down a job, often while also [&#8230;]",
+      "quality_note": "Professional insight source: useful framing, but may be marketing-led.",
+      "relevance_score": 2
+    },
+    {
+      "source": "MIT Sloan Management Review",
+      "type": "professional_insight",
+      "title": "Lessons From Tech’s Diversity Disclosures",
+      "published": "Thu, 12 Nov 2026 12:00:12 +0000",
+      "url": "https://sloanreview.mit.edu/article/lessons-from-techs-diversity-disclosures/",
+      "summary": "Aron Vellekoop León/Ikon Images Transparency can be a powerful lever, yet it is also combustible. When businesses raise visibility faster than they build the capacity to deliver on what they’ve disclosed, transparency produces resistance and often backlash from multiple directions, even from those who share the same social-progress goals. This dynamic is particularly explosive with [&#8230;]",
+      "quality_note": "Professional insight source: useful framing, but may be marketing-led.",
+      "relevance_score": 2
+    },
+    {
+      "source": "McKinsey Insights",
+      "type": "professional_insight",
+      "title": "Reflections from COP31: For companies, ‘a practical shift to action’",
+      "published": "Fri, 04 Dec 2026",
+      "url": "https://www.mckinsey.com/capabilities/sustainability/our-insights/reflections-from-cop31-for-companies-a-practical-shift-to-action",
+      "summary": "The official negotiations did not result in an agreement, but the United Nations Conference of the Parties in Antalya highlighted the business case for climate action—whether the threefold returns on adaptation spending or increasingly cost-competitive clean technologies.",
+      "quality_note": "Professional insight source: useful framing, but may be marketing-led.",
+      "relevance_score": 2
+    },
+    {
+      "source": "McKinsey Insights",
+      "type": "professional_insight",
+      "title": "Heeding the call to serve: An interview with Doug Beck",
+      "published": "Fri, 04 Dec 2026",
+      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck",
+      "summary": "The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s fundamental questions, and how collaboration can shape America’s future.",
+      "quality_note": "Professional insight source: useful framing, but may be marketing-led.",
+      "relevance_score": 2
+    },
+    {
+      "source": "McKinsey Insights",
+      "type": "professional_insight",
+      "title": "Bridging the AI value gap",
+      "published": "Fri, 04 Dec 2026",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/bridging-the-ai-value-gap",
+      "summary": "Capturing value from AI isn’t a technology problem—it’s an organizational one. Business leaders need to move away from scattered experiments to a full redesign of their operating model.",
+      "quality_note": "Professional insight source: useful framing, but may be marketing-led.",
+      "relevance_score": 2
+    },
+    {
+      "source": "McKinsey Insights",
+      "type": "professional_insight",
+      "title": "Author Talks: Why broken hierarchies are so hard to fix",
+      "published": "Fri, 04 Dec 2026",
+      "url": "https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-why-broken-hierarchies-are-so-hard-to-fix",
+      "summary": "Hierarchies can help organizations thrive—or leave employees competing for power and recognition. Stanford professor Nir Halevy explores what separates healthy hierarchies from harmful ones.",
+      "quality_note": "Professional insight source: useful framing, but may be marketing-led.",
+      "relevance_score": 2
+    },
+    {
+      "source": "McKinsey Insights",
+      "type": "professional_insight",
+      "title": "Not too big or too small: The Goldilocks level for rewiring government",
+      "published": "Thu, 03 Dec 2026",
+      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/not-too-big-or-too-small-the-goldilocks-level-for-rewiring-government",
+      "summary": "The key to scaling government digital transformations may lie in choosing the right unit of change: end-to-end domains rather than individual use cases or entire agencies.",
+      "quality_note": "Professional insight source: useful framing, but may be marketing-led.",
+      "relevance_score": 2
+    },
+    {
+      "source": "The Guardian Business",
+      "type": "independent_news",
+      "title": "Why are Europe’s carmakers scrambling to scale back their operations?",
+      "published": "Sun, 06 Dec 2026 05:00:46 GMT",
+      "url": "https://www.theguardian.com/business/2026/dec/06/why-are-europes-carmakers-scrambling-to-scale-back-their-operations",
+      "summary": "As Chinese rivals gather pace and begin manufacturing in Europe to beat tariffs the sector is in a deep existential crisis Little, it seems, is going the German car industry’s way. Ford announced this week that it was ending production in Germany after 100 years in the face of intense competition from China’s carmakers, following Volkswagen’s plan to cut 100,000 jobs . Continue reading...",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 2
+    },
+    {
+      "source": "OpenAI News",
+      "type": "company_primary_ai",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "published": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 1
+    },
+    {
+      "source": "OpenAI News",
+      "type": "company_primary_ai",
+      "title": "How we measure alignment",
+      "published": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 1
+    },
+    {
+      "source": "Google DeepMind Blog",
+      "type": "company_primary_ai",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "published": "Tue, 01 Dec 2026 17:01:46 +0000",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "summary": "",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 1
+    },
+    {
+      "source": "Google DeepMind Blog",
+      "type": "company_primary_ai",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "published": "Tue, 24 Nov 2026 13:07:53 +0000",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 1
+    },
+    {
+      "source": "Google DeepMind Blog",
+      "type": "company_primary_ai",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "published": "Mon, 23 Nov 2026 16:59:40 +0000",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 1
+    },
+    {
+      "source": "Google DeepMind Blog",
+      "type": "company_primary_ai",
+      "title": "Introducing Gemini 4 Neon",
+      "published": "Wed, 18 Nov 2026 21:35:43 +0000",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "summary": "",
+      "quality_note": "Vendor/company source: useful primary signal, but not neutral proof.",
+      "relevance_score": 1
+    },
+    {
+      "source": "BBC Business",
+      "type": "independent_news",
+      "title": "Business secretary warns against laws to slow AI development",
+      "published": "Sun, 06 Dec 2026 13:49:15 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 1
+    },
+    {
+      "source": "BBC Business",
+      "type": "independent_news",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "published": "Sun, 06 Dec 2026 01:04:36 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 1
+    },
+    {
+      "source": "BBC Business",
+      "type": "independent_news",
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
+      "published": "Sun, 06 Dec 2026 00:57:49 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+      "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 1
+    },
+    {
+      "source": "BBC Business",
+      "type": "independent_news",
+      "title": "Two British men freed after 18 years in Dubai prison",
+      "published": "Sun, 06 Dec 2026 11:04:08 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 1
+    },
+    {
+      "source": "BBC Business",
+      "type": "independent_news",
+      "title": "Wall Street to launch all-night share trading",
+      "published": "Fri, 04 Dec 2026 13:26:00 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 1
+    },
+    {
+      "source": "The Guardian Business",
+      "type": "independent_news",
+      "title": "Universities are part of the bedrock of UK plc but theyare being left to sink or swim | Heather Stewart",
+      "published": "Sun, 06 Dec 2026 11:10:30 GMT",
+      "url": "https://www.theguardian.com/business/2026/dec/06/universities-are-part-of-the-bedrock-of-uk-plc-but-they-are-being-left-to-sink-or-swim",
+      "summary": "Speed and scale of migration crackdown heaps more pressure on an important sector already starved of adequate funding and now cutting jobs When the Chinese owners of British Steel in Scunthorpe threatened to walk away last year, shutting down its historic blast furnaces, Labour dragged MPs to Westminster on a Saturday to legislate, so that ministers could take control . A year later, after negotiations foundered, British Steel was nationalised and the government whacked up tariffs on steel imports, in the hope of giving domestic production a chance. “Strong nations in a world like this need to make steel,” Keir Starmer said at the time. Continue reading...",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 1
+    },
+    {
+      "source": "The Guardian Business",
+      "type": "independent_news",
+      "title": "Extending BBC licence fee to streamers not comparable to poll tax, minister says",
+      "published": "Sun, 06 Dec 2026 13:26:02 GMT",
+      "url": "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
+      "summary": "Jonathan Reynolds dismisses Tory and Reform claims, as he says more people need to pay to secure broadcaster’s future A senior minister has rejected accusations that extending the BBC licence fee to streaming services would be akin to the poll tax, as he argued that more people needed to pay to secure the corporation’s long-term future. Jonathan Reynolds, the business secretary, dismissed claims from the Conservatives and Reform UK that forcing viewers of streaming services to pay for the BBC was comparable to Margaret Thatcher’s community charge, which triggered riots and was scrapped. Continue reading...",
+      "quality_note": "News/search source: useful for current signals, but verify important claims.",
+      "relevance_score": 1
+    },
+    {
+      "source": "GOV.UK AI business adoption",
+      "type": "official_policy",
+      "url": "https://www.gov.uk/api/search.json?q=artificial%20intelligence%20business%20adoption&count=5&order=updated-newest",
+      "error": "HTTP Error 422: Unknown Error",
+      "quality_note": "Official source: credible context, but may be broad or slow-moving.",
+      "relevance_score": 1
+    }
+  ]
+}
