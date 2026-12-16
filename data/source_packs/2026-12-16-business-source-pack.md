@@ -58,7 +58,52 @@ We're retiring standalone Power BI Copilot on January 15 , 2027 , in favor of Mi
 
 ---
 
-## 4. Toyota taps chief supply chain officer for North America
+## 4. FedEx’s peak season operations receive a helping hand from robots
+
+**Source:** Supply Chain Dive
+**Type:** fmcg_supply_chain_news
+**Published:** Wed, 16 Dec 2026 10:27:00 -0500
+**URL:** https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927/
+**Relevance score:** 5/5
+**Quality note:** Industry source: useful sector context, but check whether evidence is narrow or anecdotal.
+
+**Summary:**
+
+The carrier is looking to scale its trailer loading and unloading systems after the holiday shipping rush, an executive told Supply Chain Dive.
+
+---
+
+## 5. How a mindset shift helped Walgreens refine its micro-fulfillment strategy
+
+**Source:** Supply Chain Dive
+**Type:** fmcg_supply_chain_news
+**Published:** Wed, 16 Dec 2026 10:26:52 -0500
+**URL:** https://www.supplychaindive.com/news/how-a-mindset-shift-helped-walgreens-refine-its-micro-fulfillment-strategy/882439/
+**Relevance score:** 5/5
+**Quality note:** Industry source: useful sector context, but check whether evidence is narrow or anecdotal.
+
+**Summary:**
+
+The drugstore chain is focused on increasing utilization and improving inventory management as it grows its centralized prescription fulfillment network.
+
+---
+
+## 6. Hormel renegotiates freight rates, taps productivity to curb costs
+
+**Source:** Supply Chain Dive
+**Type:** fmcg_supply_chain_news
+**Published:** Wed, 16 Dec 2026 07:10:00 -0500
+**URL:** https://www.supplychaindive.com/news/hormel-renegotiates-freight-rates-taps-productivity-to-curb-costs/885933/
+**Relevance score:** 5/5
+**Quality note:** Industry source: useful sector context, but check whether evidence is narrow or anecdotal.
+
+**Summary:**
+
+The Spam and Skippy peanut butter maker faces the greatest risk from higher logistics costs in the first quarter of the current fiscal year, EVP and CFO Ash Bhumbla said.
+
+---
+
+## 7. Toyota taps chief supply chain officer for North America
 
 **Source:** Supply Chain Dive
 **Type:** fmcg_supply_chain_news
@@ -73,7 +118,7 @@ Kevin Austin will also serve in the role of chief quality officer and SVP of sup
 
 ---
 
-## 5. CBP eases upcoming import rule changes after stakeholder outcry
+## 8. CBP eases upcoming import rule changes after stakeholder outcry
 
 **Source:** Supply Chain Dive
 **Type:** fmcg_supply_chain_news
@@ -88,127 +133,98 @@ The agency will allow foreign importers to temporarily use a wider range of brok
 
 ---
 
-## 6. Amazon brings rapid delivery to hundreds of more markets
+## 9. Untitled
 
-**Source:** Supply Chain Dive
-**Type:** fmcg_supply_chain_news
-**Published:** Tue, 15 Dec 2026 10:00:00 -0500
-**URL:** https://www.supplychaindive.com/news/amazon-brings-rapid-delivery-to-hundreds-of-more-markets/877360/
+**Source:** Retail Gazette
+**Type:** retail_fmcg_news
+**Published:** 
+**URL:** https://www.retailgazette.co.uk/blog/feed/
 **Relevance score:** 5/5
 **Quality note:** Industry source: useful sector context, but check whether evidence is narrow or anecdotal.
+**Fetch error:** HTTP Error 403: Forbidden
 
 **Summary:**
 
-The company&rsquo;s 30-minute delivery service is now serving more than 300 cities and towns and comes on the heels of Amazon&rsquo;s same-day delivery service with groceries hitting an expansion milestone.
+
 
 ---
 
-## 7. Helly Hansen to close Washington distribution center
-
-**Source:** Supply Chain Dive
-**Type:** fmcg_supply_chain_news
-**Published:** Tue, 15 Dec 2026 09:56:51 -0500
-**URL:** https://www.supplychaindive.com/news/helly-hansen-to-close-washington-distribution-center/877159/
-**Relevance score:** 5/5
-**Quality note:** Industry source: useful sector context, but check whether evidence is narrow or anecdotal.
-
-**Summary:**
-
-The phased closure will take place between March and August next year even after parent company Kontoor Brands called the banner its &ldquo;growth engine.&rdquo;
-
----
-
-## 8. US concludes tariff agreement talks with Vietnam, India
-
-**Source:** Supply Chain Dive
-**Type:** fmcg_supply_chain_news
-**Published:** Tue, 15 Dec 2026 07:31:00 -0500
-**URL:** https://www.supplychaindive.com/news/us-concludes-tariff-agreement-talks-with-vietnam-india/877235/
-**Relevance score:** 5/5
-**Quality note:** Industry source: useful sector context, but check whether evidence is narrow or anecdotal.
-
-**Summary:**
-
-The U.S. signed joint statements with the two countries Monday but did not detail how the pacts would interact with current Trump administration tariffs.
-
----
-
-## 9. New Look suspends online trading following cyber incident
+## 10. Trimble to sell transport and logistics division for US$2.2bn
 
 **Source:** Logistics Manager
 **Type:** logistics_distribution_news
-**Published:** Tue, 15 Dec 2026 21:33:59 +0000
-**URL:** https://www.logisticsmanager.com/new-look-suspends-online-trading-following-cyber-incident/
+**Published:** Wed, 16 Dec 2026 11:42:36 +0000
+**URL:** https://www.logisticsmanager.com/trimble-to-sell-transport-and-logistics-division-for-us2-2bn/
 **Relevance score:** 5/5
 **Quality note:** Industry source: useful sector context, but check whether evidence is narrow or anecdotal.
 
 **Summary:**
 
-The post New Look suspends online trading following cyber incident appeared first on Logistics Manager .
+The post Trimble to sell transport and logistics division for US$2.2bn appeared first on Logistics Manager .
 
 ---
 
-## 10. M&S opens automated national returns centre in Sheffield
+## 11. UPS begins European RFID rollout
 
 **Source:** Logistics Manager
 **Type:** logistics_distribution_news
-**Published:** Tue, 15 Dec 2026 10:16:50 +0000
-**URL:** https://www.logisticsmanager.com/ms-opens-automated-national-returns-centre-in-sheffield/
+**Published:** Wed, 16 Dec 2026 10:00:57 +0000
+**URL:** https://www.logisticsmanager.com/ups-begins-european-rfid-rollout/
 **Relevance score:** 5/5
 **Quality note:** Industry source: useful sector context, but check whether evidence is narrow or anecdotal.
 
 **Summary:**
 
-The post M&#038;S opens automated national returns centre in Sheffield appeared first on Logistics Manager .
+The post UPS begins European RFID rollout appeared first on Logistics Manager .
 
 ---
 
-## 11. JD.com completes German warehouse automation project
+## 12. Urban Crawley fully let following Indra deal
 
 **Source:** Logistics Manager
 **Type:** logistics_distribution_news
-**Published:** Tue, 15 Dec 2026 09:51:14 +0000
-**URL:** https://www.logisticsmanager.com/jd-com-completes-german-warehouse-automation-project/
+**Published:** Wed, 16 Dec 2026 09:44:04 +0000
+**URL:** https://www.logisticsmanager.com/urban-crawley-fully-let-following-indra-deal/
 **Relevance score:** 5/5
 **Quality note:** Industry source: useful sector context, but check whether evidence is narrow or anecdotal.
 
 **Summary:**
 
-The post JD.com completes German warehouse automation project appeared first on Logistics Manager .
+The post Urban Crawley fully let following Indra deal appeared first on Logistics Manager .
 
 ---
 
-## 12. Stirling Square to take majority stake in IMI Supply Chain Solutions
+## 13. Trafford Park warehouse acquired for £17m
 
 **Source:** Logistics Manager
 **Type:** logistics_distribution_news
-**Published:** Tue, 15 Dec 2026 09:00:39 +0000
-**URL:** https://www.logisticsmanager.com/stirling-square-to-take-majority-stake-in-imi-supply-chain-solutions/
+**Published:** Wed, 16 Dec 2026 09:00:48 +0000
+**URL:** https://www.logisticsmanager.com/trafford-park-warehouse-acquired-for-17m/
 **Relevance score:** 5/5
 **Quality note:** Industry source: useful sector context, but check whether evidence is narrow or anecdotal.
 
 **Summary:**
 
-The post Stirling Square to take majority stake in IMI Supply Chain Solutions appeared first on Logistics Manager .
+The post Trafford Park warehouse acquired for £17m appeared first on Logistics Manager .
 
 ---
 
-## 13. Umberslade delivers £15m industrial milestone
+## 14. Cainiao deploys climbing robots at Hong Kong warehouse
 
 **Source:** Logistics Manager
 **Type:** logistics_distribution_news
-**Published:** Tue, 15 Dec 2026 09:00:06 +0000
-**URL:** https://www.logisticsmanager.com/umberslade-delivers-15m-industrial-milestone/
+**Published:** Wed, 16 Dec 2026 08:30:44 +0000
+**URL:** https://www.logisticsmanager.com/cainiao-deploys-climbing-robots-at-hong-kong-warehouse/
 **Relevance score:** 5/5
 **Quality note:** Industry source: useful sector context, but check whether evidence is narrow or anecdotal.
 
 **Summary:**
 
-The post Umberslade delivers £15m industrial milestone appeared first on Logistics Manager .
+The post Cainiao deploys climbing robots at Hong Kong warehouse appeared first on Logistics Manager .
 
 ---
 
-## 14. AI in the Australian for-purpose sector: How to pilot safely
+## 15. AI in the Australian for-purpose sector: How to pilot safely
 
 **Source:** McKinsey Insights
 **Type:** professional_insight
@@ -223,37 +239,7 @@ Choose a meaningful workflow—not another AI tool—to test value, manage risk,
 
 ---
 
-## 15. Hackers access Sainsbury’s customers’ personal data after cyber-attack
-
-**Source:** The Guardian Business
-**Type:** independent_news
-**Published:** Tue, 15 Dec 2026 16:08:57 GMT
-**URL:** https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack
-**Relevance score:** 5/5
-**Quality note:** News/search source: useful for current signals, but verify important claims.
-
-**Summary:**
-
-UK’s second biggest supermarket chain says breach linked to specialist site used to pre-order Christmas food Sainsbury’s has become the latest large retailer to be hit by a cyber-attack, with thousands of customers’ personal data accessed including names and addresses. The UK’s second biggest supermarket chain said the hack was linked to its Christmas food pre-ordering site, where shoppers can order turkey, cheeses and desserts for pick-up in store. Continue reading...
-
----
-
-## 16. UK small businesses overtake US in AI adoption for first time - ByteStart
-
-**Source:** Google News - UK SME AI adoption
-**Type:** news_search
-**Published:** Fri, 27 Nov 2026 08:00:00 GMT
-**URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE0zeVoxRDBXcTRaMW0xQ0RuRGNiM2pjcUxtZDFfTE1zZVJPYmpxZTBwUTFHVzlySHdsWXNtOTd3OHQ0d1puUHFMcEZpdFpUZFQ5Umh6S2o2eG9CdjQ0UVE3YmlWLWZSclZRSFEzWHRWY01WMzZBYmF1Y3pMTVk?oc=5
-**Relevance score:** 5/5
-**Quality note:** News/search source: useful for current signals, but verify important claims.
-
-**Summary:**
-
-UK small businesses overtake US in AI adoption for first time ByteStart
-
----
-
-## 17. Wider AI adoption could add £43bn to small business revenues, new modelling finds - Social Market Foundation
+## 16. Wider AI adoption could add £43bn to small business revenues, new modelling finds - Social Market Foundation
 
 **Source:** Google News - UK SME AI adoption
 **Type:** news_search
@@ -265,6 +251,21 @@ UK small businesses overtake US in AI adoption for first time ByteStart
 **Summary:**
 
 Wider AI adoption could add £43bn to small business revenues, new modelling finds Social Market Foundation
+
+---
+
+## 17. UK small businesses overtake US in AI adoption for first time - ByteStart
+
+**Source:** Google News - UK SME AI adoption
+**Type:** news_search
+**Published:** Fri, 27 Nov 2026 08:00:00 GMT
+**URL:** https://news.google.com/rss/articles/CBMifEFVX3lxTE0zeVoxRDBXcTRaMW0xQ0RuRGNiM2pjcUxtZDFfTE1zZVJPYmpxZTBwUTFHVzlySHdsWXNtOTd3OHQ0d1puUHFMcEZpdFpUZFQ5Umh6S2o2eG9CdjQ0UVE3YmlWLWZSclZRSFEzWHRWY01WMzZBYmF1Y3pMTVk?oc=5
+**Relevance score:** 5/5
+**Quality note:** News/search source: useful for current signals, but verify important claims.
+
+**Summary:**
+
+UK small businesses overtake US in AI adoption for first time ByteStart
 
 ---
 
@@ -287,7 +288,7 @@ Artificial Intelligence sector study 2025 (web version) GOV.UK
 
 **Source:** Google News - UK SME AI adoption
 **Type:** news_search
-**Published:** Tue, 01 Dec 2026 08:00:00 GMT
+**Published:** Tue, 01 Dec 2026 01:04:19 GMT
 **URL:** https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbzNJcUJZVU1GRFVLLWJwUmp6dFFPZmNtZEdLd2tMV05lM2pwTUVFT01kMHV4RjJqNVhpR1BFSnZtcDRXZ2V3Z3RyelI4SHF0TU8yVzJxUXR1aS1TYngzYjI1QVl2NmN6Y3dkUGUyUjVtX0Jsd09jTUg3cVVJcktROUpPZDBZRmpEVDB2aDM2UVp0eEVxTmNJcDVkS2p2dDZpUmVONF8xMTNWcFlnUnNuVnRzaUI0X1FmR3dEbXY1bWM0UjA3QjI5bGRSNWJ3WndjX0V5NkFR?oc=5
 **Relevance score:** 5/5
 **Quality note:** News/search source: useful for current signals, but verify important claims.
@@ -298,18 +299,18 @@ Government partners with large tech firms to offer small businesses free AI trai
 
 ---
 
-## 20. UK launches accelerator to boost AI adoption among SMEs - Digital Watch Observatory
+## 20. State of Trade H1 2026: skills, rising costs and AI adoption - FMB, Federation of Master Builders
 
 **Source:** Google News - UK SME AI adoption
 **Type:** news_search
-**Published:** Tue, 01 Dec 2026 11:28:51 GMT
-**URL:** https://news.google.com/rss/articles/CBMiaEFVX3lxTE84emxKM1BYZFJUUXY5UUNSWTItZ2FobnhvSkhGT042dHVORDRBaGJKRjFzbnFFekt3VUJtTzZkVE1zdjU0YnZqNjdDdG9oUFhBVXdhQkczWGZ2ZnZtMzZTakh0YWR2TkhE?oc=5
+**Published:** Thu, 05 Nov 2026 18:19:26 GMT
+**URL:** https://news.google.com/rss/articles/CBMimwFBVV95cUxNX3EzYnZZWDM0d2w1NFJRLVlfTFpMdUZGczdDNEtFRld6Y1hWVThSNnUyR3BkbFNOVVBwYjY3Rll3andYQkxzTzJDS3A4SDJRR3d2QzJNa1RRQWlmMU9Oa3Ffcm9fYVJpRGZXdEpZemVIX201ejZrVUp6c3ExTnlPT210amJER29BLXF4bnpwWEVNdmRzdm85Q1ExTQ?oc=5
 **Relevance score:** 5/5
 **Quality note:** News/search source: useful for current signals, but verify important claims.
 
 **Summary:**
 
-UK launches accelerator to boost AI adoption among SMEs Digital Watch Observatory
+State of Trade H1 2026: skills, rising costs and AI adoption FMB, Federation of Master Builders
 
 ---
 
@@ -388,22 +389,7 @@ Trustworthy and efficient generative AI and large language models for business p
 
 ---
 
-## 26. AI-Led Business Process Services: Beyond RPA - Tech Mahindra
-
-**Source:** Google News - business intelligence AI workflow
-**Type:** news_search
-**Published:** Tue, 15 Dec 2026 08:04:15 GMT
-**URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxNakh6VWVkYUpZY3l4MXJ2TGVsUXB3UGcwTjg1NHNIR2Jhc1RTTmxDVF9nWWFycFVfWjdvQU9qS19lZHpiZGRzanlHcHZlVGJacXd3czdXU1k2Z2pSal9SckEwX1BRUGl1b09pQkJiRUFjSUdYamtpSmVpdUdBSEgyQVpocnRwZjFuTjBnaGpXckhja1hDSWhFMFV3?oc=5
-**Relevance score:** 5/5
-**Quality note:** News/search source: useful for current signals, but verify important claims.
-
-**Summary:**
-
-AI-Led Business Process Services: Beyond RPA Tech Mahindra
-
----
-
-## 27. Serval triples valuation to $3 billion as businesses adopt AI workflow automation - Reuters
+## 26. Serval triples valuation to $3 billion as businesses adopt AI workflow automation - Reuters
 
 **Source:** Google News - business intelligence AI workflow
 **Type:** news_search
@@ -415,6 +401,21 @@ AI-Led Business Process Services: Beyond RPA Tech Mahindra
 **Summary:**
 
 Serval triples valuation to $3 billion as businesses adopt AI workflow automation Reuters
+
+---
+
+## 27. AI-Led Business Process Services: Beyond RPA - Tech Mahindra
+
+**Source:** Google News - business intelligence AI workflow
+**Type:** news_search
+**Published:** Tue, 15 Dec 2026 08:04:15 GMT
+**URL:** https://news.google.com/rss/articles/CBMimgFBVV95cUxNakh6VWVkYUpZY3l4MXJ2TGVsUXB3UGcwTjg1NHNIR2Jhc1RTTmxDVF9nWWFycFVfWjdvQU9qS19lZHpiZGRzanlHcHZlVGJacXd3czdXU1k2Z2pSal9SckEwX1BRUGl1b09pQkJiRUFjSUdYamtpSmVpdUdBSEgyQVpocnRwZjFuTjBnaGpXckhja1hDSWhFMFV3?oc=5
+**Relevance score:** 5/5
+**Quality note:** News/search source: useful for current signals, but verify important claims.
+
+**Summary:**
+
+AI-Led Business Process Services: Beyond RPA Tech Mahindra
 
 ---
 
@@ -433,37 +434,7 @@ Lenovo and ServiceNow Expand Partnership for AI-Driven IT Workflow Automation HP
 
 ---
 
-## 29. Superdrug parent AS Watson steps up AI and robotics push across 55 distribution centres - Retail Bulletin
-
-**Source:** Google News - retail distribution AI UK
-**Type:** news_search
-**Published:** Tue, 24 Nov 2026 08:00:00 GMT
-**URL:** https://news.google.com/rss/articles/CBMi5gFBVV95cUxORnA5Y2NtWTZ2VE52VW1kc3lleHQ2TEJlQ1plWXJhSkwxdzdZX3hvZ0lwaWVKZk81TF85TG1TdVFIQi1JM3dUdE1hQmZHaFNDQVFOQTNVOHQtZ1JucmNQWmdCMmdCcEVtR3ZyX0EyNVFWV243c09uOERHbkFVV1gxLVY5ZXg4LXlGcldlbS1iMm9xNGJpMkdpT0xULUZ1dlROazhNRGdVOWtHMFlEb01VRTg5NWpucjdrXzluSzdvQmdER1RLOFdaZkx4Z0hkSnFUWW44NjVBdFlRdDl6UmNITWZYX2YxZw?oc=5
-**Relevance score:** 5/5
-**Quality note:** News/search source: useful for current signals, but verify important claims.
-
-**Summary:**
-
-Superdrug parent AS Watson steps up AI and robotics push across 55 distribution centres Retail Bulletin
-
----
-
-## 30. AS Watson rolls out AI supply chain in 55 warehouses - Retail Sector
-
-**Source:** Google News - retail distribution AI UK
-**Type:** news_search
-**Published:** Mon, 23 Nov 2026 08:00:00 GMT
-**URL:** https://news.google.com/rss/articles/CBMirAFBVV95cUxQZnpkN1hWRkdnbWp4azMtcXhnVGpkMnJXTXUtQkNWdk55N2hxc25EWUdIenVJZXI0UjZKbkNBTDFlR1ZwSmhRVjFPNXRsNWNtNE9TaGMzUkMwMmpxcV9ZRi0xeGRaLThIM2ZpV2I4aXdtUDNNekhVY29ZWUtXTFZEbTNHRkE4YU9HRG53ZWE5SEZTV2lmeEJ1ZXdHVDhWLWFnYlFwVzFyeW9OY2It?oc=5
-**Relevance score:** 5/5
-**Quality note:** News/search source: useful for current signals, but verify important claims.
-
-**Summary:**
-
-AS Watson rolls out AI supply chain in 55 warehouses Retail Sector
-
----
-
-## 31. UK Retailers Are Hiring for AI and Pulling Back on Other Roles - Bloomberg.com
+## 29. UK Retailers Are Hiring for AI and Pulling Back on Other Roles - Bloomberg.com
 
 **Source:** Google News - retail distribution AI UK
 **Type:** news_search
@@ -478,7 +449,22 @@ UK Retailers Are Hiring for AI and Pulling Back on Other Roles Bloomberg.com
 
 ---
 
-## 32. ONS business, economy and technology statistics
+## 30. Superdrug parent AS Watson steps up AI and robotics push across 55 distribution centres - Retail Bulletin
+
+**Source:** Google News - retail distribution AI UK
+**Type:** news_search
+**Published:** Tue, 24 Nov 2026 08:00:00 GMT
+**URL:** https://news.google.com/rss/articles/CBMi5gFBVV95cUxORnA5Y2NtWTZ2VE52VW1kc3lleHQ2TEJlQ1plWXJhSkwxdzdZX3hvZ0lwaWVKZk81TF85TG1TdVFIQi1JM3dUdE1hQmZHaFNDQVFOQTNVOHQtZ1JucmNQWmdCMmdCcEVtR3ZyX0EyNVFWV243c09uOERHbkFVV1gxLVY5ZXg4LXlGcldlbS1iMm9xNGJpMkdpT0xULUZ1dlROazhNRGdVOWtHMFlEb01VRTg5NWpucjdrXzluSzdvQmdER1RLOFdaZkx4Z0hkSnFUWW44NjVBdFlRdDl6UmNITWZYX2YxZw?oc=5
+**Relevance score:** 5/5
+**Quality note:** News/search source: useful for current signals, but verify important claims.
+
+**Summary:**
+
+Superdrug parent AS Watson steps up AI and robotics push across 55 distribution centres Retail Bulletin
+
+---
+
+## 31. ONS business, economy and technology statistics
 
 **Source:** ONS
 **Type:** official_watchlist
@@ -494,7 +480,7 @@ Official UK statistics source for business conditions, productivity, retail, lab
 
 ---
 
-## 33. OECD AI, SMEs, productivity and digital adoption
+## 32. OECD AI, SMEs, productivity and digital adoption
 
 **Source:** OECD
 **Type:** official_watchlist
@@ -510,7 +496,7 @@ Useful for international context on SME digital adoption, productivity, AI diffu
 
 ---
 
-## 34. The Grocer - UK FMCG and grocery sector
+## 33. The Grocer - UK FMCG and grocery sector
 
 **Source:** The Grocer
 **Type:** fmcg_watchlist
@@ -526,7 +512,7 @@ Specialist UK FMCG and grocery source. Useful for suppliers, wholesalers, pricin
 
 ---
 
-## 35. IGD grocery, retail and supply-chain insight
+## 34. IGD grocery, retail and supply-chain insight
 
 **Source:** IGD
 **Type:** fmcg_watchlist
@@ -542,7 +528,7 @@ Useful for grocery, retail, wholesale and supply-chain context.
 
 ---
 
-## 36. Kantar retail and FMCG insights
+## 35. Kantar retail and FMCG insights
 
 **Source:** Kantar
 **Type:** fmcg_watchlist
@@ -558,7 +544,7 @@ Professional insight source for FMCG, retail, consumers and brand performance.
 
 ---
 
-## 37. NielsenIQ retail and FMCG insights
+## 36. NielsenIQ retail and FMCG insights
 
 **Source:** NielsenIQ
 **Type:** fmcg_watchlist
@@ -574,7 +560,7 @@ Professional retail and FMCG data source for market trends, consumer behaviour a
 
 ---
 
-## 38. How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock
+## 37. How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock
 
 **Source:** AWS Machine Learning Blog
 **Type:** ai_data_tooling
@@ -589,7 +575,7 @@ Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazo
 
 ---
 
-## 39. Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer
+## 38. Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer
 
 **Source:** AWS Machine Learning Blog
 **Type:** ai_data_tooling
@@ -604,7 +590,7 @@ Amazon SageMaker AI online model monitoring scores your model's live answers aga
 
 ---
 
-## 40. Paginated reports in Power BI support outbound access protection (Preview)
+## 39. Paginated reports in Power BI support outbound access protection (Preview)
 
 **Source:** Microsoft Power BI Blog
 **Type:** bi_tooling
@@ -619,22 +605,22 @@ Paginated reports can combine data from Power BI semantic models and other data 
 
 ---
 
-## 41. ‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme
+## 40. The Range, Wilko and Homebase warn customer data accessed in latest cyber breach
 
-**Source:** The Guardian Business
+**Source:** BBC Business
 **Type:** independent_news
-**Published:** Tue, 15 Dec 2026 16:06:15 GMT
-**URL:** https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca
+**Published:** Wed, 16 Dec 2026 12:01:59 GMT
+**URL:** https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss
 **Relevance score:** 4/5
 **Quality note:** News/search source: useful for current signals, but verify important claims.
 
 **Summary:**
 
-Financial regulator says it will no longer defend challenges to scheme after admitting errors in its figures Explainer: what happens with payouts? Britain’s financial watchdog has scrapped a £9.1bn compensation scheme over the car finance scandal, in a shock move that critics labelled a “total embarrassment” for the watchdog. The Financial Conduct ⁠Authority (FCA) said on ⁠Tuesday it was abandoning the scheme after discovering further “inconsistencies” in the data it used to determine how much banks would pay consumers. Continue reading...
+The parent company of the High Street retailers said an unauthorised third party accessed its systems.
 
 ---
 
-## 42. Harness engineering in practice: moving Deep Insight from development to production
+## 41. Harness engineering in practice: moving Deep Insight from development to production
 
 **Source:** AWS Machine Learning Blog
 **Type:** ai_data_tooling
@@ -649,7 +635,7 @@ Moving an AI agent from prototype to production raises hard questions: where to 
 
 ---
 
-## 43. Build apps from your semantic models with Power BI Desktop for Apps (Preview)
+## 42. Build apps from your semantic models with Power BI Desktop for Apps (Preview)
 
 **Source:** Microsoft Power BI Blog
 **Type:** bi_tooling
@@ -664,7 +650,7 @@ In Power BI's next chapter , we shared a direction for creating purpose-built ex
 
 ---
 
-## 44. Four Habits of Tech-Savvy Leaders
+## 43. Four Habits of Tech-Savvy Leaders
 
 **Source:** MIT Sloan Management Review
 **Type:** professional_insight
@@ -676,6 +662,21 @@ In Power BI's next chapter , we shared a direction for creating purpose-built ex
 **Summary:**
 
 Sidsel Sorensen / Ikon Images The new technology thundered onto the scene, generating fear and elation. Financial markets gyrated. An army of workers trained up quickly, many occupying jobs that had never existed before. Infrastructure no one could have anticipated needing was built at a breakneck pace. All the while, people hotly debated the technology’s [&#8230;]
+
+---
+
+## 44. Agents need master data management, and it needs them
+
+**Source:** McKinsey Insights
+**Type:** professional_insight
+**Published:** Wed, 16 Dec 2026
+**URL:** https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them
+**Relevance score:** 3/5
+**Quality note:** Professional insight source: useful framing, but may be marketing-led.
+
+**Summary:**
+
+AI agents are both dependents and orchestrators of master data. They need organized data to operate but can also do the work of keeping it organized, accessible, and trustworthy.
 
 ---
 
@@ -694,22 +695,7 @@ Here are some of the McKinsey Global Institute’s favorite data visualizations 
 
 ---
 
-## 46. Tesco plans grocery deliveries by drone
-
-**Source:** BBC Business
-**Type:** independent_news
-**Published:** Wed, 16 Dec 2026 00:16:03 GMT
-**URL:** https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss
-**Relevance score:** 3/5
-**Quality note:** News/search source: useful for current signals, but verify important claims.
-
-**Summary:**
-
-If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.
-
----
-
-## 47. Untitled
+## 46. Untitled
 
 **Source:** GOV.UK SMEs digital adoption
 **Type:** official_policy
@@ -725,7 +711,7 @@ If the trial gets the go-ahead it could be an important step towards the wider u
 
 ---
 
-## 48. Untitled
+## 47. Untitled
 
 **Source:** GOV.UK business productivity technology
 **Type:** official_policy
@@ -741,7 +727,7 @@ If the trial gets the go-ahead it could be an important step towards the wider u
 
 ---
 
-## 49. How Meesho lets AI clear low-risk pull requests
+## 48. How Meesho lets AI clear low-risk pull requests
 
 **Source:** OpenAI News
 **Type:** company_primary_ai
@@ -753,6 +739,21 @@ If the trial gets the go-ahead it could be an important step towards the wider u
 **Summary:**
 
 Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
+
+---
+
+## 49. Gemini Decision 2: A frontier decision model
+
+**Source:** Google DeepMind Blog
+**Type:** company_primary_ai
+**Published:** Tue, 15 Dec 2026 09:55:26 +0000
+**URL:** https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
+**Relevance score:** 2/5
+**Quality note:** Vendor/company source: useful primary signal, but not neutral proof.
+
+**Summary:**
+
+
 
 ---
 
@@ -876,63 +877,63 @@ Our study revealed flaws in how popular LLMs retrieve figures and calculate metr
 
 ---
 
-## 58. Rethinking work for the AI era: A conversation with UKG’s Prakash Kota
-
-**Source:** McKinsey Insights
-**Type:** professional_insight
-**Published:** Tue, 15 Dec 2026
-**URL:** https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-kota
-**Relevance score:** 2/5
-**Quality note:** Professional insight source: useful framing, but may be marketing-led.
-
-**Summary:**
-
-UKG’s chief transformation officer explains why companies should redesign work around AI and why the people side of change matters most for progress.
-
----
-
-## 59. Sainsbury's hit by data breach as spate of cyber incidents continues
-
-**Source:** BBC Business
-**Type:** independent_news
-**Published:** Tue, 15 Dec 2026 13:07:23 GMT
-**URL:** https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss
-**Relevance score:** 2/5
-**Quality note:** News/search source: useful for current signals, but verify important claims.
-
-**Summary:**
-
-Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.
-
----
-
-## 60. Meet the supermarket bargain hunters doing Christmas dinner for under £20
-
-**Source:** BBC Business
-**Type:** independent_news
-**Published:** Tue, 15 Dec 2026 15:14:24 GMT
-**URL:** https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss
-**Relevance score:** 2/5
-**Quality note:** News/search source: useful for current signals, but verify important claims.
-
-**Summary:**
-
-As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
-
----
-
-## 61. BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production
+## 58. Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair
 
 **Source:** The Guardian Business
 **Type:** independent_news
-**Published:** Tue, 15 Dec 2026 19:02:17 GMT
-**URL:** https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise
+**Published:** Wed, 16 Dec 2026 10:06:32 GMT
+**URL:** https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee
 **Relevance score:** 2/5
 **Quality note:** News/search source: useful for current signals, but verify important claims.
 
 **Summary:**
 
-Strategy from new CEO Meg O’Neill seeks ‘almost double’ returns of existing investment to drive debt reduction plan BP has pushed back its forecast for the global decline in oil and gas demand to 2035 as it set out plans to make bigger returns from fossil fuels even at low market prices. The company previously predicted that global demand would peak in 2030, so its revised forecast suggests a longer period of climbing fossil fuel consumption that would push the world’s climate targets further out of reach. Continue reading...
+Exclusive: Sir Howard Davies urges PM to ‘grip these big infrastructure things’ and bring down welfare spending Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously advised the government on the airport’s expansion. As the prime minister prepares to set out his 10-year plan on Thursday, Sir Howard Davies urged him to back the construction of a third runway at the UK’s biggest airport. Continue reading...
+
+---
+
+## 59. Tesco to test delivering groceries to shoppers’ homes by drone
+
+**Source:** The Guardian Business
+**Type:** independent_news
+**Published:** Wed, 16 Dec 2026 14:08:37 GMT
+**URL:** https://www.theguardian.com/business/2026/dec/16/tesco-drone-delivery-test
+**Relevance score:** 2/5
+**Quality note:** News/search source: useful for current signals, but verify important claims.
+
+**Summary:**
+
+Supermarket seeking planning and regulatory approval for trial of service in Lancashire Tesco is planning to test delivering groceries, such as milk and bread, directly to shoppers’ homes by drone. The supermarket chain is seeking planning and regulatory approval for a trial of the service, which could see dozens of deliveries a day reach homes up to 1.9 miles from its store in Chorley, Lancashire. Continue reading...
+
+---
+
+## 60. How Deutsche Telekom turns conversation into connection
+
+**Source:** OpenAI News
+**Type:** company_primary_ai
+**Published:** Wed, 16 Dec 2026 00:00:00 GMT
+**URL:** https://openai.com/business/customer-stories/deutsche-telekom-iaw
+**Relevance score:** 1/5
+**Quality note:** Vendor/company source: useful primary signal, but not neutral proof.
+
+**Summary:**
+
+Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.
+
+---
+
+## 61. Dynamic Weird Machine Programming
+
+**Source:** OpenAI News
+**Type:** company_primary_ai
+**Published:** Tue, 15 Dec 2026 18:00:00 GMT
+**URL:** https://openai.com/index/dynamic-weird-machine-programming
+**Relevance score:** 1/5
+**Quality note:** Vendor/company source: useful primary signal, but not neutral proof.
+
+**Summary:**
+
+OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
 
 ---
 
@@ -951,22 +952,7 @@ Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leav
 
 ---
 
-## 63. Dynamic Weird Machine Programming
-
-**Source:** OpenAI News
-**Type:** company_primary_ai
-**Published:** Tue, 15 Dec 2026 18:00:00 GMT
-**URL:** https://openai.com/index/dynamic-weird-machine-programming
-**Relevance score:** 1/5
-**Quality note:** Vendor/company source: useful primary signal, but not neutral proof.
-
-**Summary:**
-
-OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
-
----
-
-## 64. AI use is accelerating. So is the gap between companies.
+## 63. AI use is accelerating. So is the gap between companies.
 
 **Source:** OpenAI News
 **Type:** company_primary_ai
@@ -981,30 +967,14 @@ Enterprise AI use more than doubled in 2026, and agents spread across industries
 
 ---
 
-## 65. OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
-
-**Source:** OpenAI News
-**Type:** company_primary_ai
-**Published:** Mon, 14 Dec 2026 20:00:00 GMT
-**URL:** https://openai.com/index/norad-tracks-santa-2026
-**Relevance score:** 1/5
-**Quality note:** Vendor/company source: useful primary signal, but not neutral proof.
-
-**Summary:**
-
-Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.
-
----
-
-## 66. Untitled
+## 64. Lyria 4: Evolving music generation into co-production
 
 **Source:** Google DeepMind Blog
 **Type:** company_primary_ai
-**Published:** 
-**URL:** https://deepmind.google/blog/rss.xml
+**Published:** Tue, 15 Dec 2026 18:01:30 +0000
+**URL:** https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
 **Relevance score:** 1/5
 **Quality note:** Vendor/company source: useful primary signal, but not neutral proof.
-**Fetch error:** not well-formed (invalid token): line 1, column 0
 
 **Summary:**
 
@@ -1012,67 +982,157 @@ Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. 
 
 ---
 
-## 67. Millions of drivers face possible payment delays after car finance compensation scheme axed
+## 65. How Gemini 4 is helping scientists accelerate their research
+
+**Source:** Google DeepMind Blog
+**Type:** company_primary_ai
+**Published:** Tue, 15 Dec 2026 17:53:30 +0000
+**URL:** https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/
+**Relevance score:** 1/5
+**Quality note:** Vendor/company source: useful primary signal, but not neutral proof.
+
+**Summary:**
+
+
+
+---
+
+## 66. Easing power grid congestion
+
+**Source:** Google DeepMind Blog
+**Type:** company_primary_ai
+**Published:** Fri, 11 Dec 2026 14:59:34 +0000
+**URL:** https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+**Relevance score:** 1/5
+**Quality note:** Vendor/company source: useful primary signal, but not neutral proof.
+
+**Summary:**
+
+CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.
+
+---
+
+## 67. Accurate, robust transcription for real-world audio
+
+**Source:** Google DeepMind Blog
+**Type:** company_primary_ai
+**Published:** Thu, 10 Dec 2026 17:06:40 +0000
+**URL:** https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
+**Relevance score:** 1/5
+**Quality note:** Vendor/company source: useful primary signal, but not neutral proof.
+
+**Summary:**
+
+
+
+---
+
+## 68. UK inflation rate holds steady as cheaper fuel offsets higher food costs
 
 **Source:** BBC Business
 **Type:** independent_news
-**Published:** Tue, 15 Dec 2026 16:46:39 GMT
-**URL:** https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss
+**Published:** Wed, 16 Dec 2026 09:11:30 GMT
+**URL:** https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss
 **Relevance score:** 1/5
 **Quality note:** News/search source: useful for current signals, but verify important claims.
 
 **Summary:**
 
-An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
+Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.
 
 ---
 
-## 68. Pay growth fails to outstrip price rises for first time in more than three years
+## 69. What is happening to UK prices?
 
 **Source:** BBC Business
 **Type:** independent_news
-**Published:** Tue, 15 Dec 2026 08:44:20 GMT
-**URL:** https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss
+**Published:** Wed, 16 Dec 2026 12:28:25 GMT
+**URL:** https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss
 **Relevance score:** 1/5
 **Quality note:** News/search source: useful for current signals, but verify important claims.
 
 **Summary:**
 
-Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.
+UK inflation rose in September, pushed up by higher petrol and diesel prices.
 
 ---
 
-## 69. London tube drivers’ strike called off after last-minute talks
+## 70. Travelodge criticised for ending bookings for rough sleepers
+
+**Source:** BBC Business
+**Type:** independent_news
+**Published:** Wed, 16 Dec 2026 14:12:01 GMT
+**URL:** https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss
+**Relevance score:** 1/5
+**Quality note:** News/search source: useful for current signals, but verify important claims.
+
+**Summary:**
+
+The budget chain said their hotels were not suitable places to house people brought in from the streets who often had "complex needs".
+
+---
+
+## 71. Government to propose £150 fee on all households to fund BBC
+
+**Source:** BBC Business
+**Type:** independent_news
+**Published:** Wed, 16 Dec 2026 09:09:25 GMT
+**URL:** https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss
+**Relevance score:** 1/5
+**Quality note:** News/search source: useful for current signals, but verify important claims.
+
+**Summary:**
+
+The prime minister says "everybody will be asked to contribute" under the new model, which will see the licence fee cut from £180.
+
+---
+
+## 72. UK inflation holds at 3.6% despite pressure from fuel and energy prices
 
 **Source:** The Guardian Business
 **Type:** independent_news
-**Published:** Tue, 15 Dec 2026 22:26:25 GMT
-**URL:** https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk
+**Published:** Wed, 16 Dec 2026 08:27:48 GMT
+**URL:** https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates
 **Relevance score:** 1/5
 **Quality note:** News/search source: useful for current signals, but verify important claims.
 
 **Summary:**
 
-Planned industrial action threatened to cause widespread disruption in capital during last weekend before Christmas Strikes by tube drivers that threatened to cause widespread transport disruption in London for four days before Christmas have been called off. The RMT union announced it had suspended industrial action planned for December, as well as January, after talks with London Underground management at Acas. Continue reading...
+Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates Business live – latest updates Inflation remained steady at 3.6% in November despite pressure from rising fuel and energy prices over the last year. The annual rate of prices growth as measured by the consumer prices index (CPI) was in line with October’s reading , and was below the expectations of City economists, who had forecast a rise to 3.7%. Continue reading...
 
 ---
 
-## 70. SNP stands in way of Burnham’s plan to water down UK electric vehicle target
+## 73. Great Britain’s crisis-hit grid operator to scrap bonuses for bosses
 
 **Source:** The Guardian Business
 **Type:** independent_news
-**Published:** Tue, 15 Dec 2026 18:40:27 GMT
-**URL:** https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets
+**Published:** Wed, 16 Dec 2026 15:25:05 GMT
+**URL:** https://www.theguardian.com/business/2026/dec/16/great-britain-grid-operator-neseo-to-scrap-bosses-bonuses
 **Relevance score:** 1/5
 **Quality note:** News/search source: useful for current signals, but verify important claims.
 
 **Summary:**
 
-Exclusive: Proposals hang in the balance as they need approval from all UK legislatures to take effect Andy Burnham’s plans to cut the UK’s electric vehicle targets have been left in the balance after the Scottish government decided to oppose them, putting Downing Street on a collision course with Holyrood. Scotland’s economy and transport secretary, Stephen Flynn, said proposals from the UK government to cut the proportion of EVs that car companies had to sell from 80% to 53% by 2030 were “not credible”. He said Westminster had failed to provide any justification for the proposed cut and had also failed to gain support from the UK’s devolved governments before leaking the revised target to the media. “The UK government’s watering down of the ZEV mandate, and blatant disregard of the four nations policy, is wholly unacceptable. Any changes to the mandate requires agreement from all four of the UK’s government and parliaments and is dependent on devolved legislation,” Flynn said. A Scottish government source said it would not introduce the necessary legislation to change the target at Holyrood, preventing Burnham from implementing it. One suggested the Welsh and Northern Irish gover
+Neso chair says top executives will not get payouts for this year after damning investigation into control room claims The executives in charge of keeping Great Britain’s lights on will not receive annual bonuses for this year as the government’s energy grid operator descends deeper into crisis. Bosses at the National Energy System Operator will forgo potential payments worth almost half a million pounds in total after an external investigation into whistleblower allegations that electricity grids had become unmanageable. Continue reading...
 
 ---
 
-## 71. Untitled
+## 74. British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts
+
+**Source:** The Guardian Business
+**Type:** independent_news
+**Published:** Wed, 16 Dec 2026 06:02:47 GMT
+**URL:** https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning
+**Relevance score:** 1/5
+**Quality note:** News/search source: useful for current signals, but verify important claims.
+
+**Summary:**
+
+Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash. Speaking to reporters after the G20 summit in Miami, Burnham said he had heard repeatedly from other world leaders that the number of threats was dramatically increasing and warned there was potential for a catastrophic event to happen within weeks. Continue reading...
+
+---
+
+## 75. Untitled
 
 **Source:** GOV.UK AI business adoption
 **Type:** official_policy
